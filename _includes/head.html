@@ -7,6 +7,22 @@
 	<title class="pageTitle">{{ site.page_title }}</title>
 	<meta name="description" content="{{ site.app_description }}">
 
+	<link rel="canonical" href="{{ page.url | absolute_url }}">
+
+	<!-- Open Graph / Twitter -->
+	{% assign social_title = site.page_title | default: 'Sidewalk' %}
+	{% assign social_image = '/assets/og.png' | absolute_url %}
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Sidewalk">
+	<meta property="og:title" content="{{ social_title }}">
+	<meta property="og:description" content="{{ site.app_description | strip_newlines | strip | escape }}">
+	<meta property="og:url" content="{{ page.url | absolute_url }}">
+	<meta property="og:image" content="{{ social_image }}">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="{{ social_title }}">
+	<meta name="twitter:description" content="{{ site.app_description | strip_newlines | strip | escape }}">
+	<meta name="twitter:image" content="{{ social_image }}">
+
 	<link rel="shortcut icon" href="{{ site.app_icon | relative_url }}">
 
 	<!-- Smart App Banner -->

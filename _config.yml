@@ -122,5 +122,10 @@ collections:
     output: true
     permalink: /:path/
 
+# Site URL and plugins (sitemap)
+url: https://shrtlist.github.io
+plugins:
+  - jekyll-sitemap
+
 # Markdown rendering
 markdown: kramdown
