@@ -5,7 +5,7 @@
 	<base target="_blank">
 
 	<title class="pageTitle">{{ site.page_title }}</title>
-	<meta name="description" content="{{ site.app_description }}">
+	<meta name="description" content="{{ site.meta_description | default: site.app_description | strip_newlines | strip | escape }}">
 
 	<link rel="canonical" href="{{ page.url | absolute_url }}">
 
@@ -15,12 +15,12 @@
 	<meta property="og:type" content="website">
 	<meta property="og:site_name" content="Sidewalk">
 	<meta property="og:title" content="{{ social_title }}">
-	<meta property="og:description" content="{{ site.app_description | strip_newlines | strip | escape }}">
+	<meta property="og:description" content="{{ site.meta_description | default: site.app_description | strip_newlines | strip | escape }}">
 	<meta property="og:url" content="{{ page.url | absolute_url }}">
 	<meta property="og:image" content="{{ social_image }}">
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:title" content="{{ social_title }}">
-	<meta name="twitter:description" content="{{ site.app_description | strip_newlines | strip | escape }}">
+	<meta name="twitter:description" content="{{ site.meta_description | default: site.app_description | strip_newlines | strip | escape }}">
 	<meta name="twitter:image" content="{{ social_image }}">
 
 	<link rel="shortcut icon" href="{{ site.app_icon | relative_url }}">
