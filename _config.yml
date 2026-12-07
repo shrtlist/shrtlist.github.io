@@ -13,7 +13,8 @@ presskit_download_link                    :                                     
 app_icon                                  : # assets/appicon.png                      # Automatically populates if not set and if iOS app ID is set.  Otherwise enter path to icon file manually.
 app_name                                  :                                           # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
 app_price                                 :                                           # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
-app_description                           : See your contacts and prospects on one map.\nSidewalk turns your Contacts into a live map — every client, lead, and prospect, pinned exactly where they live and work. Built for salespeople, realtors, insurance agents, and anyone else who works a territory instead of a desk.
+app_description                           : See your contacts and prospects on one map.
+Sidewalk turns your Contacts into a live map — every client, lead, and prospect, pinned exactly where they live and work. Built for salespeople, realtors, insurance agents, and anyone else who works a territory instead of a desk.
 
 enable_smart_app_banner                   : true                                      # Set to true to show a smart app banner at top of page on mobile devices.
 
