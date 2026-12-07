@@ -1,5 +1,5 @@
 #page title
-page_title                                :                                           # Automatically populates with app name if not set and if iOS app ID is set. Otherwise enter manually.
+page_title                                : Sidewalk – Map Your Contacts              # Automatically populates with app name if not set and if iOS app ID is set. Otherwise enter manually.
 
 # App Info
 ios_app_id                                : 1005409136                                # Required. Enter iOS app ID to automatically populate name, price and icons (e.g. 718043190).
@@ -53,15 +53,11 @@ features                                  :
 
   - title                                 : Zoom to nearest address
     description                           : Zoom to your nearest contact when you're out in the field
-    fontawesome_icon_name                 : star
+    fontawesome_icon_name                 : location-arrow
 
-  - title                                 : Completely Private
-    description                           : Private — your contacts never leave your device
-    fontawesome_icon_name                 : private
-
-  - title                                 : # New Feature Title
-    description                           : # New Feature Description
-    fontawesome_icon_name                 : # Enter Font Awesome icon name (e.g. star). Find icons on fontawesome.com/icons.
+  - title                                 : Privacy First
+    description                           : Private — address coordinates stay on your device and are never shared. Addresses are sent to geocoding services only with your consent
+    fontawesome_icon_name                 : lock
 
 
 
