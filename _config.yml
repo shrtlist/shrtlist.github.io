@@ -129,5 +129,12 @@ url: https://shrtlist.github.io
 plugins:
   - jekyll-sitemap
 
+# Keep Google verification files out of the sitemap (the files themselves stay published)
+defaults:
+  - scope:
+      path: "google*.html"
+    values:
+      sitemap: false
+
 # Markdown rendering
 markdown: kramdown
